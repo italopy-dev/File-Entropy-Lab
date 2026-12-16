@@ -6,6 +6,15 @@ A program written in C designed to analyze files byte by byte, exploring the dis
 
 The goal is to investigate the internal structure of files through statistical analysis and low-level file processing.
 
+## How to use
+
+To compile, enter the following command in the **FILE ENTROPY LAB** directory terminal:
+```gcc -Wall -Wextra -std=c11 -I. src/*.c -o main```
+
+And to execute, type:
+```.\main.exe test.txt```
+("test.txt" can be replaced with any other file)
+
 ## Entropy
 
 Shannon entropy is a mathematical measure that represents the degree of unpredictability in a data distribution.
@@ -21,13 +30,6 @@ The calculation uses the Shannon entropy formula:
 `H(X) = -Σ p(i) * log₂(p(i))`
 
 Where `p(i)` represents the probability of occurrence of each byte value.
-
-## Planned Features
-
-- Byte frequency analysis.
-- Shannon entropy calculation.
-- Byte pattern detection.
-- Statistical reports.
 
 ## Technologies
 - C
