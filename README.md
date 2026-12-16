@@ -8,8 +8,10 @@ The goal is to investigate the internal structure of files through statistical a
 
 ## How to use
 
-To compile, enter the following command in the **FILE ENTROPY LAB** directory terminal:
-```gcc -Wall -Wextra -std=c11 -I. src/*.c -o main```
+To compile in Linux or Mac, enter the following command in the **FILE ENTROPY LAB** directory terminal:
+```make```
+If you're using MinGW on Windows, type:
+```mingw32-make```
 
 And to execute, type:
 ```.\main.exe test.txt```
