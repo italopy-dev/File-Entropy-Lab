@@ -6,7 +6,7 @@
 int main(int argc, char *argv[]) {
 
     Byte frequency_array[BYTES_SIZE];
-    unsigned char buffer[BYTES_SIZE];
+    unsigned char buffer[1024];
 
     for (int i = 0; i < BYTES_SIZE; i++) {
         frequency_array[i].value = i;
@@ -23,7 +23,7 @@ int main(int argc, char *argv[]) {
         return 1;
     }
 
-    long filesize = file_size(arq);
+    size_t filesize = file_size(arq);
     char cfilesize[20];
     convert(filesize, cfilesize, 20);
     

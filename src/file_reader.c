@@ -1,9 +1,12 @@
 #include <include/file_reader.h>
 #include <stdio.h>
 
-long file_size(FILE *file) {
+size_t file_size(FILE *file) {
     fseek(file, 0, SEEK_END);
     long size = ftell(file);
+    if (size >= 0) {
+        size = (size_t)size;
+    }
 
     return size;
 }

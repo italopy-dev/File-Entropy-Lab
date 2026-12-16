@@ -1,11 +1,13 @@
 #ifndef MAIN_H
 #define MAIN_H
 
+#include <stddef.h>
+
 #define BYTES_SIZE 256
 
 typedef struct {
     unsigned char value;
-    int frequency;
+    size_t frequency;
 } Byte;
 
 

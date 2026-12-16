@@ -13,11 +13,11 @@ void byte_count(unsigned char *buffer, Byte *array, size_t qtd) {
 
 }
 
-double entropy(Byte *array, long size) {
+double entropy(Byte *array, size_t size) {
 
     double num = 0.0;
 
-    for (int i =0; i < 256; i++) {
+    for (int i =0; i < BYTES_SIZE; i++) {
         if (array[i].frequency <= 0) {
             continue;
         }

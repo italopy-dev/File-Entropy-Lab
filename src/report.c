@@ -8,14 +8,14 @@ void print(char* name, char* size, double entropy) {
 
     printf("\nNAME: %s\n", name);
     printf("SIZE: %s\n", size);
-    printf("\nENTROPY: %f bits/Byte\n", entropy);
+    printf("\nENTROPY: %.2f bits/Byte\n", entropy);
 
 }
 
 void histogram(Byte *array) {
     printf("BYTE | FREQUENCY\n");
     for (int i = 0; i < BYTES_SIZE; i++) {
-        printf("0x%02X: %d\n", array[i].value, array[i].frequency);
+        printf("0x%02X: %zu\n", array[i].value, array[i].frequency);
     }
 }
 

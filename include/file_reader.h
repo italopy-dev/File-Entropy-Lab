@@ -4,7 +4,7 @@
 #include <stdio.h>
 
 
-long file_size(FILE *file);
+size_t file_size(FILE *file);
 
 size_t file_read(FILE *file, unsigned char *buffer, int capacity);
 
