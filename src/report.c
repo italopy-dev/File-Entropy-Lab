@@ -2,6 +2,9 @@
 #include <stdio.h>
 
 void print(char* name, char* size, double entropy) {
+    if (name == NULL || size == NULL) {
+        return;
+    }
     printf("=========================\n");
     printf("   FILE ENTROPY LAB.\n");
     printf("=========================\n");

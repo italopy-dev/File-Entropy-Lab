@@ -20,6 +20,7 @@ int main(int argc, char *argv[]) {
     char *filename = argv[1];
     FILE *arq = fopen(filename, "rb");
     if (arq == NULL) {
+        perror("Error opening the file");
         return 1;
     }
 

@@ -17,7 +17,7 @@ And to execute, type:
 ```.\main.exe "test.txt"```
 ("test.txt" can be replaced with any other file)
 And paths:
-```.\main.exe "/home/MyUser/Files/test.bin```
+```.\main.exe "/home/MyUser/Files/test.bin"```
 
 ## Entropy
 
