@@ -43,7 +43,7 @@ char *convert(long size, char vari[], int tam) {
         unity = "GB";
         break;
     case 4:
-        unity = "KB";
+        unity = "TB";
         break;
     }
     
